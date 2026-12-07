@@ -14,10 +14,11 @@ verification in the released app.
 
 `Dry/Wet` and `Blend` are in the `CHAIN` row of `SENDS`. Leave the row on
 `SENDING` for the loop to contribute to the chain. `MUTED` keeps the row's
-settings while the chain passes FEEDBACK by; `x` removes the row.
-`+ Chain` restores a removed row. When `Feed back to` targets an earlier
-module, the loop runs inside the chain and these state controls are locked
-on `SENDING`.
+settings while the chain passes FEEDBACK by. With `SOLO` on, its AUX sends
+get the loop alone whatever the `Dry/Wet`; with it off, they get the chain
+with the loop on top by `Blend` and `Dry/Wet`. When `Feed back to` targets an
+earlier module, the loop runs inside the chain: the row is locked on
+`SENDING` and `SOLO` is greyed.
 
 | Parameter | Control | Notes |
 |---|---|---|
