@@ -7,7 +7,10 @@ Open `View > AUX Buses` to check which modules send to or read from a bus.
 The table lists `BUS`, `SENDERS`, and `READERS`, with a live `PREVIEW` image.
 
 `SENDERS` lists every enabled Send currently targeting that bus, across every
-module in the chain. `READERS` lists `INSERT` and `FEEDBACK` inputs, plus `POINTCLOUD` color
+module in the chain. A sender whose send has `SOLO` on is marked `SOLO`: it
+carries that module alone (see
+[What AUX sends get](../../../concepts/aux-sends-and-buses/#what-aux-sends-get)).
+`SOLO` is set in the module's own `SENDS`. `READERS` lists `INSERT` and `FEEDBACK` inputs, plus `POINTCLOUD` color
 and depth inputs reading the bus.
 
 Related: [AUX Sends and Buses](../../../concepts/aux-sends-and-buses/).

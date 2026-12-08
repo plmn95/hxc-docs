@@ -12,13 +12,13 @@ recipe, see [Make feedback trails](../../../guides/feedback-trails/).
 The `CHAIN` controls below are from a development build and still need
 verification in the released app.
 
-`Dry/Wet` and `Blend` are in the `CHAIN` row of `SENDS`. Leave the row on
-`SENDING` for the loop to contribute to the chain. `MUTED` keeps the row's
-settings while the chain passes FEEDBACK by. With `SOLO` on, its AUX sends
-get the loop alone whatever the `Dry/Wet`; with it off, they get the chain
-with the loop on top by `Blend` and `Dry/Wet`. When `Feed back to` targets an
-earlier module, the loop runs inside the chain: the row is locked on
-`SENDING` and `SOLO` is greyed.
+`Dry/Wet` and `Blend` are in the `CHAIN` row of `SENDS`. Leave its
+`SENDING` Rocker lit for the loop to contribute to the chain. Turned off, the
+row keeps its settings while the chain passes FEEDBACK by. An AUX send with
+`SOLO` on gets the loop alone whatever the `Dry/Wet`; with it off, it gets
+the chain with the loop on top by `Blend` and `Dry/Wet`. When `Feed back to`
+targets an earlier module, the loop runs inside the chain: the row is locked
+on `SENDING` and `SOLO` is greyed on every AUX send.
 
 | Parameter | Control | Notes |
 |---|---|---|

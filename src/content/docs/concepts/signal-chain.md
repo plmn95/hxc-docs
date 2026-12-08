@@ -16,12 +16,13 @@ cleared at that point, so subsequent modules receive an empty image.
 
 Each module's `SENDS` section has a `CHAIN` row for its contribution to
 the running chain. Where present, the module's `Blend` and `Mix`, `Opacity`,
-or `Dry/Wet` controls sit in that row. Its `SENDING` / `MUTED` Rocker changes
-that contribution without changing the module's own state: muted, the chain
-passes the module by. The row stays in `SENDS`, because its `Blend` and `Mix`
-can also shape what the AUX sends get. A FEEDBACK loop routed to an earlier
-module keeps its `CHAIN` row locked on `SENDING`. What a module's AUX sends
-get is set by `SOLO`, not by this row; see
+or `Dry/Wet` controls sit in that row. Its `SENDING` Rocker changes that
+contribution without changing the module's own state: lit, the module sends
+to the chain; dark, the chain passes the module by. The row stays in
+`SENDS`, because its `Blend` and `Mix` can also shape what the AUX sends
+get. A FEEDBACK loop routed to an earlier module keeps its `CHAIN` row
+locked on `SENDING`. What each AUX send gets is set by that send's own
+`SOLO`, not by this row; see
 [What AUX sends get](../aux-sends-and-buses/#what-aux-sends-get).
 
 These `CHAIN` and `SOLO` controls are from a development build and still
