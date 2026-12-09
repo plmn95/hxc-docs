@@ -13,15 +13,11 @@ The `CHAIN` controls below are from a development build and still need
 verification in the released app.
 
 `Dry/Wet` and `Blend` are in the `CHAIN` row of `SENDS`. Leave its
-`SENDING` Rocker lit for the loop to contribute to the chain. Turned off, the
-row keeps its settings while the chain passes FEEDBACK by. The row's `MUTE`
-empties the chain after FEEDBACK while its AUX sends keep what they carry.
-An AUX send with `ISOLATE` on carries the loop alone whatever the `Dry/Wet`;
-with it off, it carries the chain with the loop on top by `Blend` and
-`Dry/Wet`. When `Feed back to` targets an earlier module, the loop runs
-inside the chain: the row is locked on `SENDING` and `ISOLATE` is greyed on
-every AUX send. The row's `MUTE` still works there and the loop keeps
-running; only the chain after FEEDBACK is empty.
+`SENDING` Rocker lit for the chain to go on after FEEDBACK. Turned off, the
+chain ends at FEEDBACK, while its AUX sends keep carrying the chain with the
+loop on top by `Blend` and `Dry/Wet`. When `Feed back to` targets an earlier
+module, the loop keeps running with `SENDING` off; only the chain after
+FEEDBACK is empty.
 
 | Parameter | Control | Notes |
 |---|---|---|

@@ -16,31 +16,24 @@ cleared at that point, so subsequent modules receive an empty image.
 
 Each module's `SENDS` section has a `CHAIN` row for its contribution to
 the running chain. Where present, the module's `Blend` and `Mix`, `Opacity`,
-or `Dry/Wet` controls sit in that row. Its `SENDING` Rocker changes that
-contribution without changing the module's own state: lit, the module sends
-to the chain; dark, the chain passes the module by. The row stays in
-`SENDS`, because its `Blend` and `Mix` can also shape what the AUX sends
-carry. A FEEDBACK loop routed to an earlier module keeps its `CHAIN` row
-locked on `SENDING`.
-
-The `CHAIN` row's `MUTE` Rocker empties the chain from this module on:
-modules after it start from an empty image, whatever `SENDING` says. Unlike
-the module's own `MUTE`, it leaves the module's AUX sends alone, so they
-carry exactly what they did before. Use it to end one section of the chain
-at a module that still feeds an AUX bus, and start the next section from
-nothing. While `MUTE` is lit, `SENDING` is dimmed; it takes over again when
-`MUTE` is off. `MUTE` also works on a routed FEEDBACK, whose loop keeps
-running.
-
-To skip a module but keep the chain, turn `SENDING` off. To empty only the
-chain after it, use the row's `MUTE`. To empty everything leaving the
-module, use the module's own `MUTE`. Neither `SENDING` nor the row's `MUTE`
-can be modulated. What each AUX send carries is set by that send's own
-`ISOLATE`, not by this row; see
+or `Dry/Wet` controls sit in that row. Its `SENDING` Rocker decides whether
+the chain goes on after the module: lit, the module sends to the chain; dark,
+the chain ends at the module, so modules after it start from an empty image.
+The module itself still runs, and its AUX sends carry exactly what they did
+before. Use it to end one section of the chain at a module that feeds an AUX
+bus, and start the next section from nothing. The chain strip marks such a
+module `AUX ONLY` and draws the link after it dark. With no AUX send either,
+it reads `NO OUTPUT` and is skipped. The row stays in `SENDS`, because its
+`Blend` and `Mix` also shape what the AUX sends carry; see
 [What AUX sends get](../aux-sends-and-buses/#what-aux-sends-get).
 
-These `CHAIN` and `ISOLATE` controls are from a development build and still
-need verification in the released app.
+To let the chain pass a module unchanged, use the module's `Bypass`. To
+end only the chain after it, turn `SENDING` off. To empty everything
+leaving the module, use the module's own `MUTE`. `SENDING` can't be
+modulated.
+
+These `CHAIN` controls are from a development build and still need
+verification in the released app.
 
 The `Blend` Selector sets how a module's image combines with what came
 before it. `FEEDBACK` also has `Loop Blend`, which sets how incoming frames
