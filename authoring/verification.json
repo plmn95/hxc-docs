@@ -10,6 +10,7 @@
         "authoring/reviews/2026-11-24/feedback-capture.md": "7cb4b55728c4351ce294ac1b525a2e05f211a02790471c5fb88da8deaadf34fc",
         "authoring/reviews/2026-11-24/feedback-controls-desktop.png": "cd27d99b98eb59ea07b5313690f5845e14afaf0cbb65c6ac797e3c1e54bddff8",
         "authoring/reviews/2026-11-24/feedback-controls-phone.png": "8528853346d3cd371d0a23e20a693ffc1be4abc161dc8c9a630e1b645a6367d2",
+        "authoring/reviews/2026-12-10/chain-send-ends-chain.md": "b5f8a4c9bf5c2ccb95e958e46937ace74e19752ef085b4a236dc446ea7a444bf",
         "authoring/scenarios/feedback-trails.json": "e3ac06b272cce13579a7a48afa3c9862ae8f2ab46506dc62252850c55084b1f0",
         "authoring/verification/feedback-trails.pending.json": "d2ac7be6e69a8ab7b998751f99bb1984c317acbcde91307aff0ecf5a4539ad3f",
         "public/examples/crt-feedback.hxc": "d2a7deb4bcf4501e6d57853cccc6e2b6d1c63442a83307c0f864e53763538274",
@@ -21,7 +22,7 @@
         "public/images/guides/feedback-trails/source-ring.png": "496f905b84102dfd74edd7d4c707c2ab190b16ff303064abc623ab96241450b4",
         "src/content/docs/guides/crt-feedback.md": "de8e202ebf4f1e8a55173729b077d93d704f35ccc06cbb77041571af391d0205",
         "src/content/docs/guides/feedback-trails.md": "58d23e0214b5fb1e8cb0d648075067c99a4959d4db937347a0ad68e7117cdc6c",
-        "src/content/docs/reference/modules/feedback.md": "6b3d745dc7f8e4da9874fd5bc1f5dd004b2881bd40871d3419e3a2b7652cfa85"
+        "src/content/docs/reference/modules/feedback.md": "266a2c8855644632307da4ec530934e1614ecf8110aa515243ffbe261a4884cc"
       },
       "checks": [
         {
@@ -33,9 +34,10 @@
             "src/content/docs/reference/modules/feedback.md"
           ],
           "evidence": [
-            "authoring/reviews/2026-11-24/feedback-capture.md"
+            "authoring/reviews/2026-11-24/feedback-capture.md",
+            "authoring/reviews/2026-12-10/chain-send-ends-chain.md"
           ],
-          "reason": "Reuses the identified source/reader review of the CHAIN locations, state semantics, routing exception, and related FEEDBACK instructions. It does not establish native interaction."
+          "reason": "Reuses the identified source/reader review of the CHAIN locations, state semantics, routing exception, and related FEEDBACK instructions. It does not establish native interaction. The 2026-12-10 review covers the rewritten CHAIN text against app commit b8df85e7 and replaces the earlier state semantics and routing exception."
         },
         {
           "kind": "native-observation",
@@ -110,11 +112,12 @@
         "authoring/reviews/2026-11-24/feedback-controls-desktop.png": "cd27d99b98eb59ea07b5313690f5845e14afaf0cbb65c6ac797e3c1e54bddff8",
         "authoring/reviews/2026-11-24/feedback-controls-phone.png": "8528853346d3cd371d0a23e20a693ffc1be4abc161dc8c9a630e1b645a6367d2",
         "authoring/reviews/2026-11-27/signal-chain-empty-areas.md": "c9842434d206689926c0fa244179768862ee5358f442eade659489e3b9211fdd",
+        "authoring/reviews/2026-12-10/chain-send-ends-chain.md": "b5f8a4c9bf5c2ccb95e958e46937ace74e19752ef085b4a236dc446ea7a444bf",
         "public/images/guides/feedback-trails/feedback-chain-controls.png": "1113f3b384321f25647b081a3e1fc17f9a557daee4e9d8c9933364090daf1ac9",
-        "src/content/docs/concepts/signal-chain.md": "38ec13126aae3c58c9760a2065e6e7119e3fb56e673ecd3963ab97e9c9df1619",
+        "src/content/docs/concepts/signal-chain.md": "fcc6d2c8659b65dba6580e1641768960a09215c9d6c99af9a3c716b4d3cc9554",
         "src/content/docs/guides/crt-feedback.md": "de8e202ebf4f1e8a55173729b077d93d704f35ccc06cbb77041571af391d0205",
         "src/content/docs/guides/feedback-trails.md": "58d23e0214b5fb1e8cb0d648075067c99a4959d4db937347a0ad68e7117cdc6c",
-        "src/content/docs/reference/modules/feedback.md": "6b3d745dc7f8e4da9874fd5bc1f5dd004b2881bd40871d3419e3a2b7652cfa85"
+        "src/content/docs/reference/modules/feedback.md": "266a2c8855644632307da4ec530934e1614ecf8110aa515243ffbe261a4884cc"
       },
       "checks": [
         {
@@ -128,9 +131,10 @@
           ],
           "evidence": [
             "authoring/reviews/2026-11-24/feedback-capture.md",
-            "authoring/reviews/2026-11-27/signal-chain-empty-areas.md"
+            "authoring/reviews/2026-11-27/signal-chain-empty-areas.md",
+            "authoring/reviews/2026-12-10/chain-send-ends-chain.md"
           ],
-          "reason": "Reuses the identified source/reader review of the CHAIN locations, state semantics, routing exception, and related FEEDBACK instructions. It does not establish native interaction. The 2026-11-27 Empty areas edit was reviewed separately and leaves the CHAIN content unchanged."
+          "reason": "Reuses the identified source/reader review of the CHAIN locations, state semantics, routing exception, and related FEEDBACK instructions. It does not establish native interaction. The 2026-11-27 Empty areas edit was reviewed separately and leaves the CHAIN content unchanged. The 2026-12-10 review covers the rewritten CHAIN text against app commit b8df85e7 and replaces the earlier state semantics and routing exception."
         },
         {
           "kind": "native-observation",
