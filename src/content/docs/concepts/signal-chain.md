@@ -40,6 +40,35 @@ before it. `FEEDBACK` also has `Loop Blend`, which sets how incoming frames
 combine with its stored image; see
 [FEEDBACK](../../reference/modules/feedback/).
 
+## Select several modules
+
+Click a module to select it. `Ctrl+click` (`Cmd+click` on macOS) adds a
+module to the selection or takes it out. `Shift+click` selects every module
+between the one you clicked before and this one, and `Ctrl+Shift+click`
+(`Cmd+Shift+click`) adds that range to what is already selected. The
+module shown in `Module` stays selected; `Escape` over `Chain`, or a click
+on empty space, keeps only that one.
+
+With several modules selected, right-click one of them for actions on all
+of them: `Duplicate`, `Copy`, `Paste`, `Group Selected`, and `Remove`. The
+`Delete`, `Ctrl+D`, `Ctrl+C`, and `Ctrl+V` shortcuts work the same way. Each
+action is one step to undo.
+
+- Duplicates go as one block after the last selected module.
+- Pasting adds the copied modules after the last selected module, in the
+  order they had, with their names. Copying one module and pasting it onto
+  one selected module still changes that module instead.
+- If any type would go past the number a patch can hold, nothing is pasted
+  or duplicated and a message names the type.
+- Modulation routings and group membership are not copied. A `FEEDBACK`
+  copied together with the module it injects into points at the new copy.
+- Dragging any selected module moves them all. Modules with others between
+  them end up next to each other at the drop point.
+
+Clicking a module inside the selection selects only that module. Switching
+patches, or adding or removing a module, keeps only the module shown in
+`Module` selected.
+
 ## Blend modes
 
 The `Blend` menu groups modes by how they change the image. `Common`

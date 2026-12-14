@@ -53,15 +53,19 @@ field. `Space` plays or pauses the clip instead of the song.
 ## Chain (while hovered)
 
 Live while the `Chain` window is under the mouse, acting on the selected
-module.
+module, or on all of them when several are selected.
 
 | Windows / Linux | macOS | Action |
 |---|---|---|
-| `F2` | `F2` / `Fn+F2` | Rename selected module |
-| `Delete` | `Fn+Delete` (or forward Delete) | Remove selected module |
-| `Ctrl+D` | `Cmd+D` | Duplicate selected module |
-| `Ctrl+C` | `Cmd+C` | Copy selected module |
-| `Ctrl+V` | `Cmd+V` | Paste onto selected module. Adds a new module of the copied type after it if the types differ. |
+| Ctrl+Click | Cmd+Click | Add a module to the selection, or take it out |
+| Shift+Click | Shift+Click | Select every module from the last clicked one to this one |
+| Ctrl+Shift+Click | Cmd+Shift+Click | Add that range to the selection |
+| `Escape` | `Escape` | Keep only the module shown in `Module` selected |
+| `F2` | `F2` / `Fn+F2` | Rename the module shown in `Module` |
+| `Delete` | `Fn+Delete` (or forward Delete) | Remove selected module(s) |
+| `Ctrl+D` | `Cmd+D` | Duplicate selected module(s) |
+| `Ctrl+C` | `Cmd+C` | Copy selected module(s) |
+| `Ctrl+V` | `Cmd+V` | With one module selected and one copied: paste onto it, or add a new module of the copied type after it if the types differ. Otherwise: add the copied modules after the selection. |
 
 ## Patches (while hovered)
 
