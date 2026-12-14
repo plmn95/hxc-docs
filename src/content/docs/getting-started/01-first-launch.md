@@ -12,7 +12,8 @@ choose `View > Layouts > Restore Default Layout`.
 the dock on the right. `Chain` and `Patches` share the bottom dock.
 
 Click the `Chain` tab, then select a module to inspect its controls in
-`Module`. A default patch contains one `OSC`, the oscillator generator.
+`Module`. Until you set a default patch of your own, a new patch contains one
+`OSC`, the oscillator generator.
 
 Click `Patches` to see the open patch slots, then return to `Chain`.
 Click `Modulation` in the right dock. If its tab is missing, enable

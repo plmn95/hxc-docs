@@ -33,19 +33,23 @@ Factory patches do not appear in `File > Recent Patches`.
 Patches and banks record the version of the app that saved them. Opening
 one from a newer version asks first, because an older version may not read
 it correctly. `Cancel` leaves the session unchanged; `Open anyway` attempts
-to load it, with no guarantee that every setting will survive. A newer
-patch set as the startup default, or reopened last, is skipped at launch
-with a message instead of a prompt. Files without a saved version open
-without this warning.
+to load it, with no guarantee that every setting will survive. Your
+default patch opens at launch even when a newer version saved it, as far
+as this version can read it. A patch reopened last from a newer version is
+skipped at launch with a message instead of a prompt. Files without a
+saved version open without this warning.
 
-## Choose what opens at startup
+## Set a default patch
 
-A slot can also be set as the startup default, from its right-click menu's
-`Set as Startup Default` or from `File > Set Active Patch as Startup
-Default`. It opens the next time Hex Composer launches.
+Right-click a slot and choose `Set as Default Patch`, or use
+`File > Set Active Patch as Default`. The default patch opens at launch,
+and new patches from `[+]`, `Add Before` and `Add After`, as well as
+`Reset to Default`, start from it. Until you set one, they start with one
+`OSC`. If it can't be opened, a message says why and asks you to set it
+again.
 
 `Reopen Last Patch on Startup`, under `File > Recent Patches`, is the
-fallback for when no startup default is set. A startup default always wins
+fallback for when no default patch is set. A default patch always wins
 over it.
 
 Related: [Signal Chain](../signal-chain/).

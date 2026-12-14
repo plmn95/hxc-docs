@@ -3,8 +3,9 @@ title: "Make a Kaleidoscope"
 description: "Build a six-segment kaleidoscope from the default OSC module and its Insert FX chain."
 ---
 
-Choose `File > Reset Active Patch to Default` to start with one `OSC`
-module in the chain.
+Click `[+]` in `Patches` to add a new patch. Unless you have set a default
+patch of your own, it starts with one `OSC` module in the chain. If yours
+has other modules, right-click each of them in `Chain` and choose `Remove`.
 
 ## Shape the pattern
 
