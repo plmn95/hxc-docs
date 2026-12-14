@@ -7,7 +7,7 @@ description: "Open patch slots and their rename, duplicate, save, and factory-pa
 starts from your default patch; the right-click menu provides the actions
 below.
 
-A slot's right-click menu contains `Rename` (`F2`, or `Fn+F2` on macOS), `Duplicate` (`Ctrl+D`, or `Cmd+D` on macOS), `Add Before`, `Add After`,
+A slot's right-click menu contains `Rename` (`F2`, or `Fn+F2` on macOS), `Duplicate` (`Ctrl+D`, or `Cmd+D` on macOS), `Add After`,
 `Set as Default Patch`, `Load Factory Patch`,
 `Reset to Default`, and `Delete`.
 

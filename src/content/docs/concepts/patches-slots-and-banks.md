@@ -43,7 +43,7 @@ saved version open without this warning.
 
 Right-click a slot and choose `Set as Default Patch`, or use
 `File > Set Active Patch as Default`. The default patch opens at launch,
-and new patches from `[+]`, `Add Before` and `Add After`, as well as
+and new patches from `[+]` and `Add After`, as well as
 `Reset to Default`, start from it. Until you set one, they start with one
 `OSC`. If it can't be opened, a message says why and asks you to set it
 again.
