@@ -6,6 +6,13 @@ description: "Renders the chain, or an AUX bus, as a 3D field of points or lines
 POINTCLOUD turns the chain or an AUX bus into a 3D field of points, lines,
 or cubes. Brightness controls depth; `Shape` determines their arrangement.
 
+Transparent areas of the `Color Source` make no points, and partly
+transparent areas make partly transparent points, so a sprite or text with
+transparency becomes a cloud of only its visible parts, with the chain
+showing through around it. Partly transparent `Square` and `Round` points
+still hide points behind them; use `Soft` for see-through overlap. For a
+black floor under the cloud, put an opaque black layer under the picture.
+
 In the volume shapes, `Galaxy Spiral`, `Noise Blob`, and `Strange Attractor`,
 each point keeps the color sampled before rotation. Turning the shape
 turns the picture and its depth with it; the back shows the picture mirrored.
